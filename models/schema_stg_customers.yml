@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Cleaned staging table for customer records."
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+
+  - name: customers_summary
+    description: "Aggregated customer order history and spend totals."
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null

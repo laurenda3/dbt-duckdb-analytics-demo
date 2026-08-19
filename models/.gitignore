@@ -1,0 +1,11 @@
+# Virtual environment
+dbt-env/
+
+# dbt compilation targets and logs
+target/
+dbt_packages/
+logs/
+
+# Local DuckDB database file
+dev.duckdb
+*.duckdb
